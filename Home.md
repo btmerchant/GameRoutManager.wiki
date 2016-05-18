@@ -1,6 +1,6 @@
 ## **Welcome to the GameRoutManager wiki!**
 
-This application gives an Amusement Company the ability to track their operations with the CRUD following functionality.
+This application gives an Amusement Company the ability to track their operations with the following CRUD functionality.
 
 * Company Information
 * Employee Information
